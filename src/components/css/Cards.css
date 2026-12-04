@@ -13,3 +13,13 @@
     display: flex;
     justify-content: center;
 }
+.cards_grid{
+    margin: 5px;
+    
+    display: grid;
+    gap: 15px;
+    grid-template: 400px 1fr/repeat(3, 1fr);
+}
+.cards_wrapp{
+    background: linear-gradient(90deg, aliceblue, lavender)
+}
