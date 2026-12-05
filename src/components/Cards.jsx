@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
 import './css/Cards.css'
+import Card from './Card';
 
 const URLS = [
-  'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu5z5Byxd2J5WY0ZvVjR5N2T2lhypOdIVMFLQfYexsglzHNZyzpiIqDwVb&s=10',
+  'https://img.magnific.com/free-photo/heart-like-love-social-media-icon-transparent-psd-file_460848-6805.jpg?semt=ais_hybrid&w=740&q=80',
   'https://ir.ozone.ru/s3/multimedia-u/c1000/6846786930.jpg',
   'https://good.kz/wp-content/uploads/2024/01/Pomegranate_4.webp'
 ]
@@ -31,6 +32,16 @@ export default function Cards() {
         <h1>Наши продукты</h1>
         <div className="cards_grid">
           {/* сетка... */}
+          <Card />
+          <Card />
+          <Card />
+          <Card />
+          <Card />
+          <Card />
+          <Card />
+          <Card />
+          <Card />
+          <Card />
         </div>
       </div>
     </div>
