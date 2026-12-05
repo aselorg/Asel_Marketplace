@@ -33,6 +33,15 @@ export default function Cards() {
         <div className="cards_grid">
           {/* сетка... */}
           <Card />
+          <Card />
+          <Card />
+          <Card />
+          <Card />
+          <Card />
+          <Card />
+          <Card />
+          <Card />
+          <Card />
         </div>
       </div>
     </div>

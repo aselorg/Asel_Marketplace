@@ -1,7 +1,7 @@
 /* Cards.css */
 .cards_banner img{
-    width: 50vw;
-    height: 70vh;
+    width: 100vw;
+    height: 80vh;
     object-fit: cover;
     box-shadow: 3px 0 3px rebeccapurple,
     -3px 0 3px rebeccapurple;
@@ -14,12 +14,15 @@
     justify-content: center;
 }
 .cards_grid{
-    margin: 5px;
-    
+    margin-top: 15px;
+
     display: grid;
     gap: 15px;
-    grid-template: 400px 1fr/repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
 }
 .cards_wrapp{
     background: linear-gradient(90deg, aliceblue, lavender)
+}
+.cards_container{
+    padding: 30px;
 }
