@@ -3,7 +3,7 @@ import { createSlice } from "@reduxjs/toolkit";
 const productsSlice = createSlice({
     name: 'products',
     initialState: {
-        products: [],
+        products: [1,2,3,4],
         error: '',
         isLoading: false,
     },
