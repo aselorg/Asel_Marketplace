@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react';
+import { useDispatch } from 'react-redux';
 import './css/Cards.css'
 import Card from './Card';
 import { useSelector } from 'react-redux';
 import { getProducts } from '../store/selectors/getProducts';
+import { loadProducts } from '../store/services/loadProducts';
 
 const URLS = [
   'https://avatars.mds.yandex.net/i?id=9d232fb1744468dc1deddd9ac4d0481b_l-4893408-images-thumbs&n=13',
@@ -17,7 +19,12 @@ export default function Cards() {
   const [urlAddress, setUrlAddress] = useState(URLS[0]);
   const { products, error, isLoading } = useSelector(getProducts);
 
+  const dispatch = useDispatch();
+  
+
   useEffect(() => {
+    dispatch(loadProducts())
+
     let nowIs = 0;
     setInterval(() => {
       nowIs += 1;
@@ -26,7 +33,7 @@ export default function Cards() {
       }
       setUrlAddress(URLS[nowIs])
     }, 2000);
-  }, [])
+  }, [dispatch])
 
   if (isLoading) {
     return (
