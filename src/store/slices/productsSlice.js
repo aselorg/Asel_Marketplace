@@ -4,7 +4,7 @@ import { loadProducts } from "../services/loadProducts";
 const productsSlice = createSlice({
     name: 'products',
     initialState: {
-        products: [1, 2, 3, 4],
+        products: [],
         error: '',
         isLoading: true,
     },
@@ -24,6 +24,7 @@ const productsSlice = createSlice({
                 state.isLoading = false;
                 state.products = actions.payload.products.map((el) => {
                     return {
+                        id: el.id,
                         name: el.title,
                         description: el.description,
                         category: el.category,
