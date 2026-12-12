@@ -20,7 +20,7 @@ export default function Cards() {
   const { products, error, isLoading } = useSelector(getProducts);
 
   const dispatch = useDispatch();
-  
+
 
   useEffect(() => {
     dispatch(loadProducts())
@@ -37,20 +37,20 @@ export default function Cards() {
 
   if (isLoading) {
     return (
-        <div className="loader_wrapp">
-            <div className="loader" />
-        </div>
+      <div className="loader_wrapp">
+        <div className="loader" />
+      </div>
     );
   };
 
   if (error) {
     return (
-        <div className="error_wrapp">
-            <div className="error">
-                <h3>Произошла ошибка</h3>
-                <p>{error}</p>
-            </div>
+      <div className="error_wrapp">
+        <div className="error">
+          <h3>Произошла ошибка</h3>
+          <p>{error}</p>
         </div>
+      </div>
     );
   };
 
@@ -60,17 +60,18 @@ export default function Cards() {
         <img src={urlAddress} alt="" />
       </div>
       <div className="cards_container">
-        <h1>Наши продукты</h1>       
+        <h1>Наши продукты</h1>
         <div className="cards_grid">
-            {products.map((product, index) => {
-                return (
-                    <Card 
-                        key={index}
-                        // Надо передать пропсы
-                        // Название, цена, картинка
-                    />
-                );
-            })}
+          {products.map((product, index) => {
+            return (
+              <Card
+                key={index}
+                product={product}
+              // Надо передать пропсы
+              // Название, цена, картинка
+              />
+            );
+          })}
         </div>
       </div>
     </div>

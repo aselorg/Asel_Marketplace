@@ -1,11 +1,20 @@
+import { useMemo } from 'react';
 import './css/Card.css'
 
-export default function Card() {
+export default function Card(props) {
+  const {product} = props;
+  const {name, price, images} = product;
+
+  const priceForm = useMemo(() => {
+    const RUB_PER_DOLLAR = 82.7;
+    return `${(price*RUB_PER_DOLLAR).toFixed(2)} руб.`;
+  }, [price])
+
   return (
       <div className="card-wrapp">
-        <img src="https://basket-01.wbbasket.ru/vol66/part6683/6683052/images/big/1.webp?picsUpdate=0" alt="" />
-        <h3>Игрушка плюшевого фламинго</h3>
-        <p>278.90 руб.</p>
+        <img src={images[0]} alt="" />
+        <h3>{name}</h3>
+        <p>{priceForm}</p>
       </div>
   );
 };
