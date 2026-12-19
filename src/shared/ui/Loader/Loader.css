@@ -1,0 +1,38 @@
+.loader_wrapp {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(243, 237, 238);
+}
+
+.loader {
+    width: 40px;
+    height: 40px;
+    border: 2px solid brown;
+    animation: load 3s infinite;
+}
+
+@keyframes load {
+    0% {
+        transform: rotate(0deg);
+        border: 2px solid brown;
+    }
+    20% {
+        transform: rotate(72deg);
+        border: 3px solid red;
+    }
+    40% {
+        transform: rotate(144deg);
+        border: 4px solid orangered;
+    }
+    60% {
+        transform: rotate(216deg);
+        border: 5px solid orange;
+    }
+    100% {
+        transform: rotate(288deg);
+        border: 3.5px solid rgb(201, 56, 3);
+    }
+}

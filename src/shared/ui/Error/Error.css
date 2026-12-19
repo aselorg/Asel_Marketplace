@@ -1,0 +1,19 @@
+.error_wrapp {
+    width: 100%;
+    height: calc(100vh - 70px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(243, 237, 238);
+}
+
+.error { 
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    color: rgb(143, 50, 50);
+    border: 2px solid rgb(143, 50, 50);
+}
