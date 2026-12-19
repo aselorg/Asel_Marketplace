@@ -4,6 +4,8 @@ import Card from './Card';
 import { useSelector } from 'react-redux';
 import { getProducts } from '../store/selectors/getProducts';
 import { useNavigate } from 'react-router-dom';
+import Loader from '../shared/ui/Loader/Loader';
+import Error from '../shared/ui/Error/Error';
 
 const URLS = [
   'https://avatars.mds.yandex.net/i?id=9d232fb1744468dc1deddd9ac4d0481b_l-4893408-images-thumbs&n=13',
@@ -37,20 +39,13 @@ export default function Cards() {
 
     if (isLoading) {
         return (
-        <div className="loader_wrapp">
-            <div className="loader" />
-        </div>
+            <Loader />
         );
     };
 
     if (error) {
         return (
-        <div className="error_wrapp">
-            <div className="error">
-            <h3>Произошла ошибка</h3>
-            <p>{error}</p>
-            </div>
-        </div>
+            <Error error={error} />
         );
     };
 
