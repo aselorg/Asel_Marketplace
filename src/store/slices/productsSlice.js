@@ -5,12 +5,26 @@ const productsSlice = createSlice({
     name: 'products',
     initialState: {
         products: [],
+        searchedProducts: [],
         error: '',
         isLoading: true,
     },
     reducers: {
         // Функции для обработка продуктов
         // Может быть сортировка, фильтрация
+        searchProducts: (state, action) => {
+            const { searchРhrase } = action.payload;
+            console.log('Вы ищите', searchРhrase);
+            // Надо придумать, как осуществить поиск по названию 
+            // Потом подумать, как искать ещё и по тегам**
+            // state.searchedProducts = ...
+
+            // Если searchРhrase пустой, то чистить searchedProducts
+
+            // В консоли должны выводиться только найденные 
+            console.log(state.searchedProducts);
+            
+        },
     },
     extraReducers: (builder) => {
         builder
