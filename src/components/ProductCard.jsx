@@ -6,8 +6,19 @@ export default function ProductCard() {
 
     return (
         <div className='product-card-wrapp'>
-            <h3>ProductCard</h3>
-            <p>Личная страничка продукта</p>
+            <img src="https://catalog-cdn.detmir.st/media/gajhLTiYGdN8iXdOZ6nXvK7QlHooRB56VtAxofRCw7U=.jpeg" alt="" />
+            <div className="product-card-content">
+                <h3>Фламинго</h3>
+                <p>Мягкая подушка-игрушка Ферлинго, кукла-птичка с длинными лапками, розовый Ферлинго, мультяшная кукла-животное, украшение для дома.
+                </p>
+                <p>Количество: 256 штук</p>
+                <p>Цена: 120 руб.</p>
+                <p>Рэйтинг: 3.05 звёзд</p>
+                <p>Категория: мягкие игрушки</p>
+                <p>Врэнд: Хуолиняо</p>
+                <br />
+                <span>#игрушки</span>
+            </div>
         </div>
     );
 };

@@ -1,3 +1,40 @@
 .product-card-wrapp {
     padding: 30px;
+    position: relative;
+    background: linear-gradient(130deg, aliceblue, aliceblue, lavender, aliceblue);;
+}
+
+.product-card-wrapp img {
+    width: 100%;
+    object-fit: cover;
+    filter: blur(2px) brightness(80%);
+    border-radius: 10px;
+}
+
+.product-card-content {
+    position: absolute;
+    top: 20px;
+    padding: 20px;
+}
+
+.product-card-content h3 {
+    font-size: 50px;
+    letter-spacing: 3px;
+    padding-top: 5px;
+    color: aliceblue;
+    text-shadow: 2px 2px 10px rebeccapurple;
+}
+
+.product-card-content p{
+    padding-top: 10px;
+    color: rebeccapurple;
+    font-size: 20px;
+    text-shadow: 2px 2px 1px aliceblue;
+}
+
+.product-card-content span {
+    background-color: rebeccapurple;
+    border-radius: 5px;
+    color: aliceblue;
+    box-shadow: 2px 2px 2px lavender;
 }
