@@ -1,8 +1,13 @@
 import { useParams } from 'react-router-dom'
 import './css/ProductCard.css'
+import { useSelector } from 'react-redux';
+import { getProductById } from '../store/selectors/getProductById';
 
 export default function ProductCard() {
     const { id } = useParams() // Это ID из URL. Так мы узнаем, какой продукт открыт
+    const currentProduct = useSelector((state) => getProductById(state, +id));
+    console.log(currentProduct);
+    
 
     return (
         <div className='product-card-wrapp'>

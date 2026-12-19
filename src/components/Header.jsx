@@ -6,7 +6,7 @@ export default function Header() {
     <div className='header_wrapp'>
         <section className='header_section'>
             <h3 className='header_h3'>𓅝 Сообщество фламингосов</h3>
-            <input className='header_input' type="text" />
+            <input className='header_input' type="text" placeholder='Поиск' />
         </section>
         <nav className='header_nav'>
             <Link to='/'>🏠︎ Главная</Link>
