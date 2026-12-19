@@ -1,10 +1,8 @@
 import { useCallback, useEffect, useState } from 'react';
-import { useDispatch } from 'react-redux';
 import './css/Cards.css'
 import Card from './Card';
 import { useSelector } from 'react-redux';
 import { getProducts } from '../store/selectors/getProducts';
-import { loadProducts } from '../store/services/loadProducts';
 import { useNavigate } from 'react-router-dom';
 
 const URLS = [
@@ -19,7 +17,6 @@ const URLS = [
 export default function Cards() {
     const [urlAddress, setUrlAddress] = useState(URLS[0]);
     const { products, error, isLoading } = useSelector(getProducts);
-    const dispatch = useDispatch();
     const navigate = useNavigate();
     
     const handleOpenCard = useCallback((id) => {
@@ -28,8 +25,6 @@ export default function Cards() {
     }, [navigate]);
 
     useEffect(() => {
-        dispatch(loadProducts())
-
         let nowIs = 0;
         setInterval(() => {
         nowIs += 1;
@@ -38,7 +33,7 @@ export default function Cards() {
         }
         setUrlAddress(URLS[nowIs])
         }, 2000);
-    }, [dispatch])
+    }, [])
 
     if (isLoading) {
         return (
